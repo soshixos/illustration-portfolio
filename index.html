@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="light dark"/>
 <link rel="icon" href="data:,"/>
-<title>soshixos — Illustrator / Sketcher / Cartoonist Portfolio</title>
+<title>soshixos — Illustration, Sketching & Cartooning Portfolio</title>
 <meta name="description" content="Portfolio of soshixos (Yuni Agung Saputra) — illustration, sketching and cartooning. Character design, comics, editorial cartoons, botanical and storybook illustration from Purwokerto, Indonesia."/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,7 +53,7 @@ h1,h2,h3{line-height:1.05;margin:0}
 .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
 .chip{border:1.5px solid var(--ink);border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px;background:var(--card)}
 .chip.a{background:var(--mustard);color:#1C1913}.chip.b{background:var(--teal);color:#fff;border-color:var(--teal)}.chip.c{background:var(--pink);color:#fff;border-color:var(--pink)}
-.hero-img{margin:26px 0 8px;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-img{margin:26px 0 8px;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);position:relative}
 .hero-img img{width:100%;height:min(62vh,560px);object-fit:cover}
 .hero-cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 4px 0;color:var(--muted);font-size:14px}
 .hero-cap b{color:var(--ink)}
@@ -80,7 +80,7 @@ section{padding:52px 0}
 .fbtn{border:1.5px solid var(--ink);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:800;cursor:pointer;font-family:inherit;font-size:15px}
 .fbtn.active{background:var(--ink);color:var(--bg)}
 .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.work{background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.04)}
+.work{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.04)}
 .work.wide{grid-column:1/-1}
 .work button.thumb{all:unset;display:block;width:100%;cursor:zoom-in}
 .work img{width:100%;height:340px;object-fit:cover}
@@ -122,44 +122,16 @@ section{padding:52px 0}
 .contact-card .btn.white{background:#fff;color:#1C1913;border-color:#fff}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
-/* documentation note */
-.doc-note{margin-top:10px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13.5px;color:var(--muted)}
-.doc-note b{color:var(--teal);font-weight:800}
-
-/* tools */
-.tools{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-.tool{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
-.tool .tname{font-family:"DM Serif Display",serif;font-size:20px;line-height:1.15}
-.tool p{color:var(--muted);font-size:14px;margin:8px 0 0}
-.coretag{display:inline-block;background:var(--accent);color:#fff;font-size:11px;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:999px;vertical-align:middle;margin-left:8px;font-family:"Karla",sans-serif}
-
-/* series strip */
-.series-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:14px}
-.series-strip figure{margin:0}
-.series-strip img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px}
-.series-strip figcaption{font-size:11px;font-weight:800;text-align:center;margin-top:4px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
-
-/* reference to variation */
-.ref-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.ref-step{background:var(--card);border-radius:16px;overflow:hidden}
-.ref-step img{width:100%;height:230px;object-fit:cover;object-position:top}
-.ref-body{padding:14px 16px 16px}
-.ref-body b{font-family:"Caveat",cursive;font-size:23px;color:var(--accent)}
-.ref-body p{color:var(--muted);font-size:14px;margin:4px 0 0}
-
 /* lightbox */
 .lb{position:fixed;inset:0;background:rgba(10,8,5,.92);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}
 .lb.open{display:flex}
 .lb figure{max-width:1000px;width:100%;margin:0}
-.lb img{width:100%;max-height:78vh;object-fit:contain;border-radius:14px;background:transparent}
+.lb img{width:100%;max-height:78vh;object-fit:contain;border-radius:14px;background:#fff}
 .lb figcaption{color:#fff;margin-top:12px;font-size:16px}
 .lb-close{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
 .hidden{display:none!important}
 
 @media(max-width:860px){
-  .tools{grid-template-columns:repeat(2,1fr)}
-  .series-strip{grid-template-columns:repeat(3,1fr)}
-  .ref-flow{grid-template-columns:repeat(2,1fr)}
   .pillars,.steps{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,1fr)}
   .gallery,.two,.about{grid-template-columns:1fr}
@@ -174,7 +146,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 <header class="topbar"><div class="wrap topbar-in">
   <div class="logo">soshixos<span>.</span></div>
   <nav class="nav" aria-label="Portfolio sections">
-    <a href="#work">Work</a><a href="#variation">Reference → Variation</a><a href="#expertise">Expertise</a><a href="#process">Process</a><a href="#tools">Tools</a><a href="#skills">Skills</a><a href="#about">About</a>
+    <a href="#work">Work</a><a href="#expertise">Expertise</a><a href="#process">Process</a><a href="#skills">Skills</a><a href="#about">About</a>
   </nav>
   <a class="btn orange" href="https://www.linkedin.com/in/yuni-agung-saputra" target="_blank" rel="noopener">LinkedIn ↗</a>
 </div></header>
@@ -182,7 +154,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 <main class="wrap">
   <!-- HERO -->
   <div class="hero">
-    <span class="kicker"><span class="dot"></span> Illustrator / Sketcher / Cartoonist • Purwokerto, Indonesia</span>
+    <span class="kicker"><span class="dot"></span> Available for illustration roles • Purwokerto, Indonesia</span>
     <h1 class="serif">I draw stories<br/>people <em>feel</em> — in ink,<br/>pencil &amp; pixels.</h1>
     <p class="hero-sub"><strong>soshixos</strong> is the artist name of <strong>Yuni Agung Saputra</strong> — illustrator, sketcher, and cartoonist. This portfolio is built around the three areas this role evaluates: <strong>illustration, sketching, and cartooning</strong> — with full process notes under every piece.</p>
     <div class="hero-meta">
@@ -196,10 +168,10 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
     <div class="hero-cap"><span><b>Featured:</b> “The Little Agronomist” — a young artist sketches rice &amp; dragonflies at the foot of Mount Slamet.</span><span>Digital illustration • Storybook style</span></div>
 
     <div class="stats">
-      <div class="stat"><strong>50</strong><span>Finished pieces in this portfolio</span></div>
+      <div class="stat"><strong>18</strong><span>Finished pieces in this portfolio</span></div>
       <div class="stat"><strong>3</strong><span>Core disciplines — illustration, sketching, cartooning</span></div>
       <div class="stat"><strong>2</strong><span>Workflows — traditional &amp; digital</span></div>
-      <div class="stat"><strong>13</strong><span>Cartooning works — comics, characters &amp; gag cartoons</span></div>
+      <div class="stat"><strong>2</strong><span>Original 4-panel comics + character &amp; expression sheets</span></div>
     </div>
   </div>
 
@@ -213,25 +185,14 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
     </div>
   </section>
 
-  <!-- REFERENCE TO VARIATION -->
-  <section id="variation" style="padding-top:6px">
-    <div class="sec-head"><h2 class="serif">From reference to variation</h2><p>The heart of this role: start from a reference, keep the character unmistakably the same person, and still invent something new. Here is that workflow on <strong>Nara</strong>, the character from the design series in the gallery — reference, sketch, creative variation, final artwork.</p></div>
-    <div class="ref-flow">
-      <div class="ref-step"><img src="assets/work-002.webp" alt="Reference portrait of the character Nara"/><div class="ref-body"><b>01 — Reference</b><p>The master reference portrait. Nara’s identity anchors are fixed here first: black bob haircut, frangipani hairpin, freckles, amber-brown eyes, rust-orange scarf.</p></div></div>
-      <div class="ref-step"><img src="assets/work-003.webp" alt="Graphite-style sketch study of Nara redrawn from the reference"/><div class="ref-body"><b>02 — Sketch</b><p>A graphite-style study redrawn from the reference to lock proportion, likeness and expression — before any styling, costume or colour is allowed in.</p></div></div>
-      <div class="ref-step"><img src="assets/work-004.webp" alt="Steampunk creative variation of Nara"/><div class="ref-body"><b>03 — Variation</b><p>The creative leap: a steampunk world, new costume, new props — while every identity anchor stays exactly where the reference put it. Same girl, new universe.</p></div></div>
-      <div class="ref-step"><img src="assets/work-005.webp" alt="Final cinematic artwork of Nara in neon rain"/><div class="ref-body"><b>04 — Final</b><p>The finished artwork: cinematic lighting, teal-and-orange grading and full detail. A completely new piece that is still, instantly, Nara.</p></div></div>
-    </div>
-  </section>
-
   <!-- GALLERY -->
   <section id="work" style="padding-top:10px">
-    <div class="sec-head"><h2 class="serif">Selected work</h2><p>Tap any artwork to view it full-screen. Use the filters to jump straight to the discipline you want to evaluate. These are the 50 strongest pieces, curated from a larger study set: sample works created digitally for this portfolio, each labelled with the style it demonstrates — full-colour illustration, graphite-style sketching, ink &amp; wash, or flat-colour cartooning. Newer pieces also document the creative decisions, style choices, and prompt metadata behind them, including a six-piece character-design series that holds one character’s identity constant across six visual styles.</p></div>
+    <div class="sec-head"><h2 class="serif">Selected work</h2><p>Tap any artwork to view it full-screen. Use the filters to jump straight to the discipline you want to evaluate. All pieces below are sample works created digitally for this portfolio, each labelled with the style it demonstrates — full-colour illustration, graphite-style sketching, ink &amp; wash, or flat-colour cartooning.</p></div>
     <div class="filters" role="group" aria-label="Filter work by discipline">
-      <button class="fbtn active" data-filter="all">All work (50)</button>
-      <button class="fbtn" data-filter="illustration">Illustration (24)</button>
-      <button class="fbtn" data-filter="sketching">Sketching (13)</button>
-      <button class="fbtn" data-filter="cartooning">Cartooning (13)</button>
+      <button class="fbtn active" data-filter="all">All work (18)</button>
+      <button class="fbtn" data-filter="illustration">Illustration (8)</button>
+      <button class="fbtn" data-filter="sketching">Sketching (5)</button>
+      <button class="fbtn" data-filter="cartooning">Cartooning (5)</button>
     </div>
 
     <div class="gallery" id="gallery">
@@ -245,7 +206,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-006.webp" data-title="Morning Market — Editorial illustration"><img src="assets/work-006.webp" alt="Colourful illustration of a bustling Indonesian traditional morning market"/></button>
+        <button class="thumb" data-full="assets/work-002.webp" data-title="Morning Market — Editorial illustration"><img src="assets/work-002.webp" alt="Colourful illustration of a bustling Indonesian traditional morning market"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Editorial</span></div>
         <h3>Morning Market</h3><p>A busy traditional market at sunrise — fruit, flowers, spices, and small human moments everywhere you look. A test of crowd composition: many figures, none of them stealing the scene.</p>
         <div class="process-note"><b>What it proves →</b> Multi-figure composition, colour grouping, and scene density without visual chaos.</div>
@@ -253,7 +214,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-007.webp" data-title="Under the Surface — Fantasy illustration"><img src="assets/work-007.webp" alt="Girl swimming underwater with sea turtles and coral reef"/></button>
+        <button class="thumb" data-full="assets/work-003.webp" data-title="Under the Surface — Fantasy illustration"><img src="assets/work-003.webp" alt="Girl swimming underwater with sea turtles and coral reef"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Fantasy</span></div>
         <h3>Under the Surface</h3><p>A dreamy vertical composition — a girl drifting with sea turtles through coral and light rays. Designed as a picture-book cover: one clear focal figure, atmosphere doing the storytelling.</p>
         <div class="process-note"><b>What it proves →</b> Vertical composition, underwater light, and emotional / atmospheric illustration.</div>
@@ -261,7 +222,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-008.webp" data-title="Lantern Festival Night — Cinematic illustration"><img src="assets/work-008.webp" alt="Night festival illustration with glowing lanterns in an Indonesian village"/></button>
+        <button class="thumb" data-full="assets/work-004.webp" data-title="Lantern Festival Night — Cinematic illustration"><img src="assets/work-004.webp" alt="Night festival illustration with glowing lanterns in an Indonesian village"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Night scene</span></div>
         <h3>Lantern Festival Night</h3><p>Indigo night, golden lanterns, wayang silhouettes, and sparklers. The challenge here is value control — keeping a dark scene readable, warm, and magical instead of muddy.</p>
         <div class="process-note"><b>What it proves →</b> Night lighting, glow effects, and cinematic mood.</div>
@@ -269,7 +230,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-009.webp" data-title="Botanical Friends — Botanical illustration meets cartoon"><img src="assets/work-009.webp" alt="Botanical illustration of tropical plants with cute cartoon fruit characters"/></button>
+        <button class="thumb" data-full="assets/work-005.webp" data-title="Botanical Friends — Botanical illustration meets cartoon"><img src="assets/work-005.webp" alt="Botanical illustration of tropical plants with cute cartoon fruit characters"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Botanical</span><span class="tag">Signature piece</span></div>
         <h3>Botanical Friends</h3><p>My signature crossover: scientifically observed plants — chilli, rice, orchid — given cartoon personalities. My Agrotechnology degree (Universitas Muhammadiyah Purwokerto) means the botany is drawn correctly, not guessed.</p>
         <div class="process-note"><b>Why it matters →</b> Perfect for educational content for kids: accurate plants, friendly faces.</div>
@@ -277,7 +238,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work wide" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-010.webp" data-title="The Dragon Keeper of the Floating Isles — Fantasy character illustration"><img src="assets/work-010.webp" alt="Fantasy illustration of a young girl in a batik scarf leading a small green dragon across floating islands at sunset"/></button>
+        <button class="thumb" data-full="assets/work-006.webp" data-title="The Dragon Keeper of the Floating Isles — Fantasy character illustration"><img src="assets/work-006.webp" alt="Fantasy illustration of a young girl in a batik scarf leading a small green dragon across floating islands at sunset"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Fantasy</span><span class="tag">Character &amp; world</span></div>
         <h3>The Dragon Keeper of the Floating Isles</h3><p>An original fantasy world: a young keeper in a woven batik scarf leads her small emerald dragon across floating islands and waterfalls above the clouds. The character was designed first — scarf, satchel, frangipani in her hair — then the world was built around her, so the piece works both as a character showcase and as a full environment.</p>
         <div class="process-note"><b>Process →</b> Character silhouette &amp; costume thumbnails → island shapes placed on a diagonal for depth → warm sunset palette locked early → dragon’s golden horns echoed in the sky light.</div>
@@ -285,7 +246,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-011.webp" data-title="The Village on the Sky Whale — Fantasy world illustration"><img src="assets/work-011.webp" alt="Fantasy illustration of a giant sky whale carrying a small Javanese village through dawn clouds"/></button>
+        <button class="thumb" data-full="assets/work-007.webp" data-title="The Village on the Sky Whale — Fantasy world illustration"><img src="assets/work-007.webp" alt="Fantasy illustration of a giant sky whale carrying a small Javanese village through dawn clouds"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Fantasy world</span></div>
         <h3>The Village on the Sky Whale</h3><p>World-building in a single frame: a whole Javanese village — Joglo roofs, laundry lines, a water tower — rides a gentle giant whale through dawn clouds, with two children waving from its back. Everyday details (hanging laundry, lit windows) are what sell the impossible scale.</p>
         <div class="process-note"><b>What it proves →</b> Imaginative world-building, scale contrast, and soft atmospheric colour.</div>
@@ -293,7 +254,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-012.webp" data-title="Harvest at Dawn — Editorial illustration"><img src="assets/work-012.webp" alt="Editorial illustration of farmers harvesting golden rice in terraced fields at dawn"/></button>
+        <button class="thumb" data-full="assets/work-008.webp" data-title="Harvest at Dawn — Editorial illustration"><img src="assets/work-008.webp" alt="Editorial illustration of farmers harvesting golden rice in terraced fields at dawn"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Editorial</span></div>
         <h3>Harvest at Dawn</h3><p>Farmers bring in the golden rice at first light — caping hats, bamboo carrying poles, egrets over the mist. Drawn from real harvest practice I know from my Agrotechnology studies, so the tools, bundles, and terrace workflow are accurate, not decorative.</p>
         <div class="process-note"><b>What it proves →</b> Multi-figure work scenes, dawn light, and authentic agricultural detail.</div>
@@ -302,7 +263,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 
       <!-- SKETCHING -->
       <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-013.webp" data-title="Mbah — Graphite portrait study"><img src="assets/work-013.webp" alt="Detailed graphite pencil portrait sketch of an elderly Javanese man wearing a blangkon"/></button>
+        <button class="thumb" data-full="assets/work-009.webp" data-title="Mbah — Graphite portrait study"><img src="assets/work-009.webp" alt="Detailed graphite pencil portrait sketch of an elderly Javanese man wearing a blangkon"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Portrait</span><span class="tag">Graphite</span></div>
         <h3>“Mbah” — Portrait Study</h3><p>Portrait of an elderly Javanese farmer, rendered in a detailed graphite-sketch style in a patterned blangkon. Every wrinkle is built with cross-hatching, not smudging. Corner insets show the supporting studies: blangkon construction, an eye study, and a hand study.</p>
         <div class="process-note"><b>Technique →</b> Block-in with light gesture → anatomical landmarks → cross-hatched value layers → darkest accents only at the end.</div>
@@ -310,7 +271,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-014.webp" data-title="Joglo House — On-location ink and wash sketch"><img src="assets/work-014.webp" alt="Ink and watercolour wash sketch of a traditional Javanese Joglo house"/></button>
+        <button class="thumb" data-full="assets/work-010.webp" data-title="Joglo House — On-location ink and wash sketch"><img src="assets/work-010.webp" alt="Ink and watercolour wash sketch of a traditional Javanese Joglo house"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Architecture</span><span class="tag">Ink &amp; wash</span></div>
         <h3>Joglo House — Ink & Wash Study</h3><p>A traditional Joglo house rendered in an ink & wash sketch style, finished with a sepia / sage wash. Loose pen-style line work for energy, measured lines where the architecture demands it — plus detail studies of roof and pillars.</p>
         <div class="process-note"><b>Technique →</b> Perspective block-in → ink over pencil → single restrained wash pass.</div>
@@ -318,7 +279,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-015.webp" data-title="Animal Studies — Gesture and anatomy sketch page"><img src="assets/work-015.webp" alt="Sketchbook page of pencil animal studies — cats, rooster and water buffalo"/></button>
+        <button class="thumb" data-full="assets/work-011.webp" data-title="Animal Studies — Gesture and anatomy sketch page"><img src="assets/work-011.webp" alt="Sketchbook page of pencil animal studies — cats, rooster and water buffalo"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Animals</span><span class="tag">Gesture</span></div>
         <h3>Animal Studies</h3><p>A sketchbook-style study page: cats sleeping, stretching and jumping, a rooster, and a water buffalo. Fast gesture lines first, anatomy second — the exact practice that makes cartoon animals move convincingly later.</p>
         <div class="process-note"><b>Technique →</b> 30-second gestures → construction shapes → selective detail on faces &amp; feet.</div>
@@ -326,7 +287,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-016.webp" data-title="Ibu in Kebaya — Graphite portrait study"><img src="assets/work-016.webp" alt="Detailed graphite pencil portrait sketch of a Javanese woman in a lace kebaya with jasmine flowers in her sanggul bun, with hand, eye and jasmine inset studies"/></button>
+        <button class="thumb" data-full="assets/work-012.webp" data-title="Ibu in Kebaya — Graphite portrait study"><img src="assets/work-012.webp" alt="Detailed graphite pencil portrait sketch of a Javanese woman in a lace kebaya with jasmine flowers in her sanggul bun, with hand, eye and jasmine inset studies"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Portrait</span><span class="tag">Graphite</span></div>
         <h3>“Ibu” — Kebaya Portrait Study</h3><p>A profile portrait in a detailed graphite-sketch style: lace kebaya, sanggul bun, and jasmine woven through the hair — each blossom drawn individually. The inset studies (eye, hand, jasmine sprig) are the homework behind the portrait: nothing in the main drawing is guessed.</p>
         <div class="process-note"><b>Technique →</b> Profile construction lines → hair mass blocked as one dark shape → lace and jasmine built up with fine cross-hatching → highlights lifted last.</div>
@@ -334,7 +295,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-017.webp" data-title="Banyumas Street Corner — Ink and wash urban sketch"><img src="assets/work-017.webp" alt="Ink and watercolour wash urban sketch of a Banyumas street corner with a colonial shophouse, becak pedicab and warung stall"/></button>
+        <button class="thumb" data-full="assets/work-013.webp" data-title="Banyumas Street Corner — Ink and wash urban sketch"><img src="assets/work-013.webp" alt="Ink and watercolour wash urban sketch of a Banyumas street corner with a colonial shophouse, becak pedicab and warung stall"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Urban sketching</span><span class="tag">Ink &amp; wash</span></div>
         <h3>Banyumas Street Corner — Urban Sketch</h3><p>An on-location style ink &amp; wash sketch: colonial shophouse, a becak waiting under a banyan tree, a warung stall, and the tangle of power lines every Indonesian street wears. Drawn fast and loose on purpose — energy first, corrections never.</p>
         <div class="process-note"><b>Technique →</b> Horizon &amp; big shapes in pencil → confident ink pass (no erasing) → three restrained washes: ochre, sage, dusty blue.</div>
@@ -343,7 +304,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 
       <!-- CARTOONING -->
       <article class="work wide" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-018.webp" data-title="Character Sheet — Koko the Cat, Cabe the Chilli Hero, Owi the Owl"><img src="assets/work-018.webp" alt="Cartoon character design sheet with a cat barista, chilli superhero and owl librarian in multiple poses and expressions"/></button>
+        <button class="thumb" data-full="assets/work-014.webp" data-title="Character Sheet — Koko the Cat, Cabe the Chilli Hero, Owi the Owl"><img src="assets/work-014.webp" alt="Cartoon character design sheet with a cat barista, chilli superhero and owl librarian in multiple poses and expressions"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Character design</span><span class="tag">Mascot-ready</span></div>
         <h3>Character Sheet: Koko, Cabe &amp; Owi</h3><p>Three original characters, each shown in multiple poses and expressions to prove consistency — the core skill behind mascots, stickers, and animation-ready design. <strong>Koko</strong>, a cheerful cat barista; <strong>Cabe</strong>, a tiny chilli-pepper superhero; and <strong>Owi</strong>, a sleepy owl librarian. Bold outlines, flat colour, instant readability at small sizes.</p>
         <div class="process-note"><b>Design rules →</b> Silhouette first → 3-value colour limit per character → expressions must read at thumbnail size.</div>
@@ -351,7 +312,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work wide" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-019.webp" data-title="Bibo Learns to Grow — Original 4-panel comic"><img src="assets/work-019.webp" alt="Four-panel cartoon comic about a small blue robot learning to grow a sunflower"/></button>
+        <button class="thumb" data-full="assets/work-015.webp" data-title="Bibo Learns to Grow — Original 4-panel comic"><img src="assets/work-015.webp" alt="Four-panel cartoon comic about a small blue robot learning to grow a sunflower"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Comics</span><span class="tag">Sequential art</span></div>
         <h3>“Bibo Learns to Grow” — 4-Panel Comic</h3><p>An original wordless-readable comic: Bibo the robot finds a seed (1), over-waters it in a huge splash (2), waits with comic impatience (3), and celebrates a giant sunflower (4). Setup → exaggeration → reaction → payoff — classic cartoon timing in four beats, with empty speech balloons ready for lettering in any language.</p>
         <div class="process-note"><b>Storytelling →</b> Each panel changes one thing: emotion, scale, or time — so a child can “read” it without words.</div>
@@ -359,7 +320,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-020.webp" data-title="Nature vs. Screen — Editorial cartoon"><img src="assets/work-020.webp" alt="Editorial cartoon about nature versus smartphone technology"/></button>
+        <button class="thumb" data-full="assets/work-016.webp" data-title="Nature vs. Screen — Editorial cartoon"><img src="assets/work-016.webp" alt="Editorial cartoon about nature versus smartphone technology"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Editorial</span></div>
         <h3>Nature vs. Screen</h3><p>A single-panel editorial cartoon built on one visual metaphor — technology and nature at the same table. Shows gag construction and commentary cartooning, not just cute characters.</p>
         <div class="process-note"><b>What it proves →</b> Idea-first cartooning: the joke works before any caption is added.</div>
@@ -367,7 +328,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work wide" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-021.webp" data-title="Mbah Putri — 12-expression cartoon sheet"><img src="assets/work-021.webp" alt="Cartoon expression sheet showing one grandmother character in twelve different facial expressions"/></button>
+        <button class="thumb" data-full="assets/work-017.webp" data-title="Mbah Putri — 12-expression cartoon sheet"><img src="assets/work-017.webp" alt="Cartoon expression sheet showing one grandmother character in twelve different facial expressions"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Expression sheet</span><span class="tag">Character consistency</span></div>
         <h3>“Mbah Putri” — 12-Expression Sheet</h3><p>One character, twelve emotions: laughing, gasping, suspicious, sleepy, proud, worried, winking, fuming, daydreaming, embarrassed, determined, content. Mbah Putri — grey bun, round glasses, floral apron — stays perfectly on-model across the whole grid, which is exactly what animators and sticker sets demand.</p>
         <div class="process-note"><b>Design rules →</b> Same head shape &amp; proportions in every cell → only brows, eyes, and mouth change → each expression must read at sticker size.</div>
@@ -375,314 +336,11 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
       </article>
 
       <article class="work wide" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-022.webp" data-title="The Satay Cat and the Buffalo — Original 4-panel comic"><img src="assets/work-022.webp" alt="Four-panel cartoon comic about a cat satay seller at a night market helped by a water buffalo"/></button>
+        <button class="thumb" data-full="assets/work-018.webp" data-title="The Satay Cat and the Buffalo — Original 4-panel comic"><img src="assets/work-018.webp" alt="Four-panel cartoon comic about a cat satay seller at a night market helped by a water buffalo"/></button>
         <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Comics</span><span class="tag">Sequential art</span></div>
         <h3>“The Satay Cat &amp; the Buffalo” — 4-Panel Comic</h3><p>A second original comic, set at a night market: a proud little satay cat fans his grill (1), a gust of wind blows sparks everywhere (2), a passing buffalo calmly fans the coals with one breath (3), and earns the first plate of satay (4). Pride → disaster → unexpected help → gratitude — a complete story arc in four panels, again with empty balloons ready for lettering.</p>
         <div class="process-note"><b>Storytelling →</b> The joke is carried by expressions and one visual gag — the buffalo’s breath — so it reads wordlessly in any market, anywhere.</div>
         <div class="meta-row"><span>Comic strip</span><span>4 panels</span><span>Kids / educational</span></div></div>
-      </article>
-
-            <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-023.webp" data-title="Moonlit Terrace Guardian — Illustration"><img src="assets/work-023.webp" alt="Illustration of a young guardian with a lantern on moonlit rice terraces beside a carved stone statue" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Storybook</span><span class="tag">Digital</span></div>
-        <h3>Moonlit Terrace Guardian</h3><p>A young guardian keeps the night watch over flooded rice terraces, his lantern answering the full moon, a carved stone guardian at his side. A night scene built on one warm light against deep indigo.</p>
-        <div class="process-note"><b>Process →</b> Thumbnail komposisi segitiga → blok warna datar → detail hidup (kunang-kunang, pantulan bulan) ditambah terakhir agar fokus tetap terbaca.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Satu sumber cahaya hangat (lentera) melawan malam indigo yang dingin, supaya penjaga langsung terbaca; patung batu meniru pose-nya untuk menggandakan ide “penjaga”.<br/><b>Style choices →</b> Storybook painterly dengan kuas bertekstur; palet terbatas indigo / teal / kuning lentera.<br/><b>Prompt metadata →</b> Prompt: “young guardian with lantern on moonlit rice terraces beside carved stone statue, full moon, fireflies, painterly storybook illustration” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-024.webp" data-title="Koi Pond at Noon — Illustration"><img src="assets/work-024.webp" alt="Illustration of a koi pond at noon with orange koi, lotus leaves and pink lotus flowers" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Editorial</span><span class="tag">Digital</span></div>
-        <h3>Koi Pond at Noon</h3><p>Orange and white koi drift between lotus pads under hard noon sun — a calm, patterned editorial piece about light on water.</p>
-        <div class="process-note"><b>Process →</b> Palet dibatasi tiga warna utama; nilai gelap-terang dikunci dulu sebelum detail, supaya adegan ramai tetap ringan dibaca.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Sudut pandang agak dari atas mengubah kolam menjadi pola daun teratai dan koi oranye; cahaya siang yang terang dan nyaris tanpa bayangan menjaga rasa tenang khas editorial.<br/><b>Style choices →</b> Ilustrasi editorial cerah, cahaya dappled, hijau segar dan aksen oranye koi.<br/><b>Prompt metadata →</b> Prompt: “koi pond at noon, orange and white koi, lotus leaves, pink lotus, stone pond edge, dappled sunlight” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-025.webp" data-title="Orchid Greenhouse Keeper — Illustration"><img src="assets/work-025.webp" alt="Illustration of a woman watering orchids inside a glass greenhouse full of tropical plants" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Botanical</span><span class="tag">Digital</span></div>
-        <h3>Orchid Greenhouse Keeper</h3><p>The keeper of a glass greenhouse waters her orchids in soft morning light — a botanical illustration where every plant is drawn from real structure, not decoration.</p>
-        <div class="process-note"><b>Process →</b> Riset foto referensi lokasi asli → sketsa kasar 5 menit → pewarnaan berlapis dengan tekstur gouache digital.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Sang penjaga diletakkan tidak di tengah, di antara anggrek yang lebih besar dari dirinya, supaya rumah kaca terasa sebagai dunianya; lengkung air dari gembor meniru lengkung bunga anggrek.<br/><b>Style choices →</b> Ilustrasi botanical subur, cahaya pagi lembut menembus kaca, hijau tropis berlapis.<br/><b>Prompt metadata →</b> Prompt: “woman watering orchids inside a glass greenhouse, lush tropical plants, soft morning light, painterly illustration” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-026.webp" data-title="River Spirit Festival — Illustration"><img src="assets/work-026.webp" alt="Illustration of a night river festival with floating lanterns and a glowing deer-shaped river spirit" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Festival</span><span class="tag">Digital</span></div>
-        <h3>River Spirit Festival</h3><p>On festival night the river carries a hundred lanterns — and something older carries the river: a deer-shaped spirit of light drifting between them under dramatic clouds.</p>
-        <div class="process-note"><b>Process →</b> Cahaya jadi aktor utama: satu sumber cahaya jelas, sisanya pantulan lembut — trik yang sama dipakai di karya malam dan fajar.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Rusa roh yang bercahaya adalah satu-satunya bentuk putih dalam adegan biru gelap, jadi mata menangkap keajaibannya dulu, lampion kemudian.<br/><b>Style choices →</b> Ilustrasi festival malam, biru pekat dengan aksen hangat lampion, awan dramatis.<br/><b>Prompt metadata →</b> Prompt: “night river festival, floating paper lanterns on dark water, glowing deer-shaped river spirit, dramatic sky” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-027.webp" data-title="Banyan Tree Library — Illustration"><img src="assets/work-027.webp" alt="Illustration of a giant banyan tree with a small library built into its trunk, children reading by lamplight" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Storybook</span><span class="tag">Digital</span></div>
-        <h3>Banyan Tree Library</h3><p>A library grown into the roots of a giant banyan — shelves in the trunk, lamps in the branches, and two children reading where the roots make a doorway.</p>
-        <div class="process-note"><b>Process →</b> Thumbnail komposisi segitiga → blok warna datar → detail hidup (lampu gantung, akar, buku) ditambah terakhir.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Perpustakaan di dalam akar membuat membaca terasa seperti berlindung; lampu hangat di batang yang gelap menciptakan kontras “rumah di dalam alam”.<br/><b>Style choices →</b> Storybook hangat, kontras hangat-dingin, tekstur akar dan kulit pohon yang rinci.<br/><b>Prompt metadata →</b> Prompt: “giant banyan tree with a cosy library inside its trunk and roots, children reading, warm hanging lamps, bookshelves” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-028.webp" data-title="Firefly Rice Field — Illustration"><img src="assets/work-028.webp" alt="Illustration of a child holding a glass jar in a rice field at dusk surrounded by fireflies" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Night scene</span><span class="tag">Digital</span></div>
-        <h3>Firefly Rice Field</h3><p>Dusk in the rice field, and the air itself lights up — a child with an empty jar decides some lights are better left flying.</p>
-        <div class="process-note"><b>Process →</b> Siluet karakter diuji hitam-putih dulu; kalau sudah terbaca, baru kostum dan warna lingkungan dibangun di sekitarnya.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Ratusan cahaya kecil pada kedalaman berbeda menjual skala sawah; toples di tangan anak adalah titik paling terang sekaligus pusat cerita.<br/><b>Style choices →</b> Ilustrasi senja, palet teal-emas, pijar lembut (soft glow) berlapis.<br/><b>Prompt metadata →</b> Prompt: “small child holding a glass jar in a rice field at dusk, hundreds of glowing fireflies, mountains behind” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-029.webp" data-title="Floating Market Morning — Illustration"><img src="assets/work-029.webp" alt="Illustration of a floating market at sunrise with wooden boats full of bananas, mangoes and flowers" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Editorial</span><span class="tag">Digital</span></div>
-        <h3>Floating Market Morning</h3><p>Sunrise trade on the river — wooden boats piled with bananas, mangoes and flowers, vendors calling across the water before the town wakes.</p>
-        <div class="process-note"><b>Process →</b> Palet dibatasi tiga warna utama; nilai gelap-terang dikunci dulu sebelum detail, supaya adegan ramai tetap ringan dibaca.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Perahu disusun diagonal untuk menciptakan gerak; warna hasil bumi dikelompokkan (pisang kuning, bunga merah muda) supaya adegan ramai tetap terbaca.<br/><b>Style choices →</b> Ilustrasi editorial matahari terbit, pantulan air yang tenang, warna buah yang jenuh.<br/><b>Prompt metadata →</b> Prompt: “floating market at sunrise, wooden boats piled with bananas, mangoes and flowers, smiling vendors, calm river” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-030.webp" data-title="Lotus Lantern Lake — Illustration"><img src="assets/work-030.webp" alt="Illustration of a night lake with lotus flowers and glowing floating lanterns under a full moon" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Night scene</span><span class="tag">Digital</span></div>
-        <h3>Lotus Lantern Lake</h3><p>A still lake at night: lotus blooms, floating lanterns, and the moon doubled in the water. Quiet, symmetrical, and built almost entirely from reflections.</p>
-        <div class="process-note"><b>Process →</b> Cahaya jadi aktor utama: satu sumber cahaya jelas, sisanya pantulan lembut — trik yang sama dipakai di karya malam dan fajar.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Pantulan yang nyaris cermin menggandakan pijar lampion dan membuat malam terasa hening; bunga teratai menjangkar latar depan.<br/><b>Style choices →</b> Ilustrasi malam yang tenang, indigo dan emas, pantulan air rinci.<br/><b>Prompt metadata →</b> Prompt: “serene night lake, lotus flowers, glowing floating lanterns, full moon reflections on water, palm silhouettes” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-031.webp" data-title="Night Train to Banyumas — Illustration"><img src="assets/work-031.webp" alt="Illustration of a steam train with lit windows crossing a bridge over a valley at night" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Cinematic</span><span class="tag">Digital</span></div>
-        <h3>Night Train to Banyumas</h3><p>The last train crosses the high bridge into Banyumas — a ribbon of lit windows moving through a blue valley, the moon riding along above it.</p>
-        <div class="process-note"><b>Process →</b> Thumbnail komposisi segitiga → blok warna datar → detail hidup (uap, lampu desa) ditambah terakhir agar fokus tetap terbaca.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Jendela kereta yang menyala adalah satu-satunya pita hangat melintasi lembah malam yang biru — kereta terasa sebagai “rumah yang bergerak”.<br/><b>Style choices →</b> Ilustrasi malam sinematik, biru pekat dengan aksen jendela amber, uap lokomotif.<br/><b>Prompt metadata →</b> Prompt: “steam train with warmly lit windows crossing a high bridge over a river valley at night, big moon, village lights below” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-032.webp" data-title="The Last Lighthouse Keeper — Illustration"><img src="assets/work-032.webp" alt="Illustration of an elderly lighthouse keeper holding a lantern on a rocky coast at dusk" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Cinematic</span><span class="tag">Digital</span></div>
-        <h3>The Last Lighthouse Keeper</h3><p>An old keeper climbs the rocks at dusk with his lantern lit, while the great lamp behind him sweeps the sea — two lights, one duty, forty years of evenings.</p>
-        <div class="process-note"><b>Process →</b> Cahaya jadi aktor utama: satu sumber cahaya jelas, sisanya pantulan lembut — trik yang sama dipakai di karya malam dan fajar.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Penjaga digambar profil dengan lentera yang meniru sorot mercusuar di belakangnya — dua cahaya, satu tugas; ombak dan camar mengisi skala pantai.<br/><b>Style choices →</b> Ilustrasi painterly sinematik, langit senja dramatis, laut berombak rinci.<br/><b>Prompt metadata →</b> Prompt: “elderly lighthouse keeper with a lantern on a rocky coast at dusk, rotating lamp beam, waves, gulls, dramatic sky, painterly illustration” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work wide" data-cat="illustration">
-        <div class="work-body" style="padding-top:20px"><div class="tags"><span class="tag hot">Character design</span><span class="tag">Series</span><span class="tag">One character · six styles</span></div>
-        <h3>Meet Nara — one character, six visual worlds</h3><p>The six pieces below are a single character-design series. <strong>Nara</strong> — a 12-year-old Indonesian girl with a chin-length black bob, a white frangipani hairpin above her left ear, freckles, amber-brown eyes, and a rust-orange scarf — keeps exactly the same visual identity while the style changes around her: <strong>steampunk, retro, vintage, surreal, cinematic, and glitch art</strong>. Holding identity constant across styles and themes is the core skill behind character work for games, books, and brands — so each piece documents the decisions, style choices, and prompt metadata behind it.</p>
-        <div class="series-strip">
-          <figure><img src="assets/work-004.webp" alt="Nara — steampunk variation" loading="lazy"/><figcaption>Steampunk</figcaption></figure>
-          <figure><img src="assets/work-033.webp" alt="Nara — retro variation" loading="lazy"/><figcaption>Retro</figcaption></figure>
-          <figure><img src="assets/work-002.webp" alt="Nara — vintage variation" loading="lazy"/><figcaption>Vintage</figcaption></figure>
-          <figure><img src="assets/work-034.webp" alt="Nara — surreal variation" loading="lazy"/><figcaption>Surreal</figcaption></figure>
-          <figure><img src="assets/work-005.webp" alt="Nara — cinematic variation" loading="lazy"/><figcaption>Cinematic</figcaption></figure>
-          <figure><img src="assets/work-035.webp" alt="Nara — glitch art variation" loading="lazy"/><figcaption>Glitch art</figcaption></figure>
-        </div>
-        <p style="margin-top:12px">Same face, same haircut, same hairpin, same scarf — six different worlds. That side-by-side consistency is the brief behind the whole series.</p>
-        <div class="meta-row"><span>Character design series</span><span>6 variations</span><span>Identity anchors: bob · frangipani hairpin · freckles · rust-orange scarf</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-004.webp" data-title="Nara — Steampunk Skies — Character series"><img src="assets/work-004.webp" alt="Steampunk illustration of Nara wearing brass goggles and a gear-covered vest, holding a mechanical bird, airship behind her" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Character design</span><span class="tag">Steampunk</span></div>
-        <h3>Nara</h3><p>Nara as a young sky-engineer: brass goggles, a vest full of gears, and a mechanical bird of her own making, with an airship crossing a copper sky.</p>
-        <div class="process-note"><b>Process →</b> Siluet dan jangkar identitas dikunci dulu (bob, jepit kamboja, syal oranye karat) → kostum steampunk dibangun di sekitarnya → latar airship terakhir.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Kacamata didorong ke dahi supaya wajahnya tetap terbaca penuh; burung mekanik kuningan memberi referensi skala yang ramah untuk dunia steampunk.<br/><b>Style choices →</b> Steampunk painterly — tembaga, kuningan, teal; ornamen roda gigi padat diletakkan di belakang figur agar siluet tetap bersih.<br/><b>Prompt metadata →</b> Prompt: “same character Nara, steampunk, brass goggles on forehead, brown leather gear vest, tiny brass mechanical bird, airship, copper-teal sky” · Seri karakter 1/6 · Jangkar identitas: bob hitam, jepit kamboja, freckles, syal oranye karat.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Character series 1 / 6</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-033.webp" data-title="Nara — Retro Radio Days — Character series"><img src="assets/work-033.webp" alt="Retro 1960s poster style illustration of Nara in a polka-dot dress beside a vintage scooter and radio" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Character design</span><span class="tag">Retro</span></div>
-        <h3>Nara</h3><p>Nara in a 1960s poster world — polka-dot dress, a teal scooter, and a radio as big as her torso, all flat shapes and halftone dots.</p>
-        <div class="process-note"><b>Process →</b> Palet dibatasi mustard / teal / krem sejak awal; tekstur halftone ditambahkan sebagai lapisan terakhir.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Skuter dan radio adalah properti era yang diletakkan di kedua sisinya seperti tata letak poster; gaun polka-dot mengulangi tekstur titik halftone pada latar.<br/><b>Style choices →</b> Poster retro 1960-an — bentuk datar, halftone dot, palet terbatas mustard-teal-krem.<br/><b>Prompt metadata →</b> Prompt: “same character Nara, 1960s retro poster style, polka-dot dress, vintage scooter, big retro radio, halftone dots, flat shapes” · Seri karakter 2/6 · Jangkar identitas sama.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Character series 2 / 6</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-002.webp" data-title="Nara — Vintage Portrait — Character series"><img src="assets/work-002.webp" alt="Sepia vintage portrait illustration of Nara in a lace-collared dress against an old studio backdrop" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Character design</span><span class="tag">Vintage</span></div>
-        <h3>Nara</h3><p>Nara as an early-1900s studio portrait — lace collar, painted backdrop, sepia tones — the kind of photograph a grandmother keeps in a tin box.</p>
-        <div class="process-note"><b>Process →</b> Pose formal studio dipilih lebih dulu; efek usia (vignette, grain, tepi aus) dikerjakan sebagai lapisan penutup.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Pose studio formal dan latar lukisan menjual eranya; hanya syal dan jepit rambut yang membawa kehangatan warna di tengah sepia.<br/><b>Style choices →</b> Gaya foto vintage berwarna tangan (hand-coloured), sepia, vignette lembut, grain halus.<br/><b>Prompt metadata →</b> Prompt: “same character Nara, sepia vintage portrait, lace-collared dress, painted studio backdrop with potted palm, soft vignette, grain” · Seri karakter 3/6 · Jangkar identitas sama.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Character series 3 / 6</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-034.webp" data-title="Nara — The Sky Is a Sea — Character series"><img src="assets/work-034.webp" alt="Surreal illustration of Nara holding a transparent umbrella while fish swim through a twilight sky with a crescent moon and floating island" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Character design</span><span class="tag">Surreal</span></div>
-        <h3>Nara</h3><p>In Nara’s dream the sky is a sea: fish swim where rain should fall, a floating island carries a tiny village, and her umbrella is ready for both weather and water.</p>
-        <div class="process-note"><b>Process →</b> Satu aturan dunia ditetapkan dulu — “langit = laut” — lalu semua detail (ikan, payung transparan, pulau melayang) mengikuti aturan itu.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Payung transparan menyiratkan hujan yang sebenarnya adalah laut — ikan berenang di tempat tetes hujan seharusnya; pulau melayang mencerminkan skala kecilnya terhadap bulan.<br/><b>Style choices →</b> Surreal painterly seperti mimpi, palet teal-violet senja, cahaya bulan lembut.<br/><b>Prompt metadata →</b> Prompt: “same character Nara, surreal dreamscape, colourful fish swimming through twilight sky, transparent umbrella, giant crescent moon, floating island with tiny houses” · Seri karakter 4/6 · Jangkar identitas sama.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Character series 4 / 6</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-005.webp" data-title="Nara — Cinematic Rain — Character series"><img src="assets/work-005.webp" alt="Cinematic illustration of Nara in a rain-soaked neon-lit street at night, her scarf blowing in the wind" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Character design</span><span class="tag">Cinematic</span></div>
-        <h3>Nara</h3><p>A film still that never was: Nara turns into the neon rain, scarf caught by the wind — one frame, and you already know the whole movie’s mood.</p>
-        <div class="process-note"><b>Process →</b> Komposisi diatur seperti still film: subjek di sepertiga frame, cahaya tepi (rim light) memisahkannya dari latar, pantulan basah mengisi latar bawah.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Syal yang tertiup hingga ke mulutnya di tengah embusan adalah ketukan emosionalnya; pantulan neon dan rim light yang bercerita, wajah tetap seimbang antara bayangan dan cahaya.<br/><b>Style choices →</b> Sinematik ala film still, colour grade teal-and-orange, pantulan jalan basah, hujan rinci.<br/><b>Prompt metadata →</b> Prompt: “same character Nara, cinematic film still, rain-soaked neon night street, dramatic rim light, wet pavement reflections, scarf blowing in the wind, teal-and-orange grade” · Seri karakter 5/6 · Jangkar identitas sama.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Character series 5 / 6</span></div></div>
-      </article>
-
-      <article class="work" data-cat="illustration">
-        <button class="thumb" data-full="assets/work-035.webp" data-title="Nara — Glitch Signal — Character series"><img src="assets/work-035.webp" alt="Glitch art portrait of Nara with RGB channel splitting, pixel sorting and scanlines on a neon grid background" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Illustration</span><span class="tag">Character design</span><span class="tag">Glitch art</span></div>
-        <h3>Nara</h3><p>Nara’s portrait, broadcast through a broken signal — RGB channels split, pixels sort into streaks, but the smile arrives intact.</p>
-        <div class="process-note"><b>Process →</b> Potret dasar digambar bersih dulu; efek glitch (RGB split, pixel sorting, scanline) diterapkan berlapis dan dikurangi di area mata.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Irisan glitch dijauhkan dari mata supaya ekspresinya selamat dari “kerusakan” — identitas dulu, efek kemudian.<br/><b>Style choices →</b> Glitch art digital — RGB channel split, pixel sorting, scanline, latar grid neon gelap.<br/><b>Prompt metadata →</b> Prompt: “same character Nara, glitch art portrait, RGB colour-channel splitting, pixel-sorting streaks, scanlines, datamosh fragments, neon grid background” · Seri karakter 6/6 · Jangkar identitas sama.</div>
-        <div class="meta-row"><span>Digital illustration</span><span>Character series 6 / 6</span></div></div>
-      </article>
-
-      <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-036.webp" data-title="Hands Study — Holding Rice — Sketching study"><img src="assets/work-036.webp" alt="Graphite sketch study of two hands holding a sheaf of rice stalks" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Figure</span><span class="tag">Graphite</span></div>
-        <h3>Hands Study</h3><p>Two hands cradle a sheaf of ripe rice — a study in finger anatomy, gentle pressure, and the texture of grain against skin.</p>
-        <div class="process-note"><b>Process →</b> Observasi langsung jadi acuan: proporsi diukur dengan pensil, lalu garis tinta ditegaskan tanpa menghapus garis pencarian.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Batang padi dipegang vertikal supaya jari membungkus secara alami — genggaman tangan itu sendiri adalah komposisinya.<br/><b>Style choices →</b> Studi grafit, bayangan cross-hatching, garis konstruksi dibiarkan terlihat.<br/><b>Prompt metadata →</b> Prompt: “graphite pencil sketch, two detailed hands holding a sheaf of rice stalks, cross-hatching, warm cream sketchbook paper” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Graphite-style sketch</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-037.webp" data-title="Elder Hands with Rosary — Sketching study"><img src="assets/work-037.webp" alt="Graphite sketch study of elderly wrinkled hands holding wooden rosary beads" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Figure</span><span class="tag">Graphite</span></div>
-        <h3>Elder Hands with Rosary</h3><p>Wrinkled hands at prayer, rosary beads worn smooth — every fold built from patient cross-hatching rather than smudging.</p>
-        <div class="process-note"><b>Process →</b> Blok-in gesture ringan → penanda anatomi → lapisan nilai cross-hatch → aksen tergelap hanya di akhir.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Manik-manik membentuk lingkaran yang memandu mata mengelilingi kedua tangan; arsiran terdalam disimpan untuk lipatan di antara jari.<br/><b>Style choices →</b> Studi nilai (value study) grafit kontras tinggi, tekstur kulit rinci.<br/><b>Prompt metadata →</b> Prompt: “graphite pencil sketch, wrinkled elderly hands clasped around wooden rosary beads, deep cross-hatching in the folds” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Graphite-style sketch</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-038.webp" data-title="Buffalo Head Study — Sketching study"><img src="assets/work-038.webp" alt="Graphite sketch study of water buffalo heads from front and three-quarter views" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Animal</span><span class="tag">Graphite</span></div>
-        <h3>Buffalo Head Study</h3><p>One buffalo, two angles — front and three-quarter — working out how those great horns curve before they ever appear in a finished painting.</p>
-        <div class="process-note"><b>Process →</b> Gesture 30 detik → bentuk konstruksi → detail selektif pada wajah dan tanduk.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Dua sudut kepala dalam satu halaman membuktikan lengkung tanduk dari depan maupun tiga per empat — pekerjaan rumah di balik semua kerbau di portofolio ini.<br/><b>Style choices →</b> Studi anatomi hewan grafit, arsiran tekstur bulu pendek.<br/><b>Prompt metadata →</b> Prompt: “graphite pencil sketch, water buffalo head study, front and three-quarter views, big curved horns, textured hatching” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Graphite-style sketch</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-039.webp" data-title="Market Vendor Portrait — Sketching study"><img src="assets/work-039.webp" alt="Graphite portrait sketch of a smiling market vendor woman with baskets of vegetables" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Portrait</span><span class="tag">Graphite</span></div>
-        <h3>Market Vendor Portrait</h3><p>A market vendor mid-laugh, headscarf bright even in pencil — portrait practice drawn from the morning market’s real faces.</p>
-        <div class="process-note"><b>Process →</b> Blok-in proporsi wajah → arsiran berlapis untuk kain dan kulit → sorotan diangkat terakhir.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Keranjang di kedua sudut bawah membingkai potret sehingga senyumnya menjadi puncak segitiga komposisi.<br/><b>Style choices →</b> Potret grafit dengan aksen tinta selektif, latar pasar disederhanakan.<br/><b>Prompt metadata →</b> Prompt: “graphite portrait sketch, smiling market vendor woman wearing a headscarf, baskets of vegetables beside her” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Graphite-style sketch</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-040.webp" data-title="Fisherman Mending Nets — Sketching study"><img src="assets/work-040.webp" alt="Sketch of a fisherman sitting and mending a fishing net among coils of rope" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Figure</span><span class="tag">Graphite</span></div>
-        <h3>Fisherman Mending Nets</h3><p>Harbour work, drawn slowly: a fisherman mending his net stitch by stitch, coils of rope at his feet, the boats waiting behind him.</p>
-        <div class="process-note"><b>Process →</b> Observasi langsung jadi acuan: proporsi diukur dengan pensil, lalu garis tinta ditegaskan tanpa menghapus garis pencarian.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Gulungan jaring menciptakan lingkaran berulang yang kontras dengan postur nelayan yang diam dan fokus.<br/><b>Style choices →</b> Sketsa observasi grafit dan tinta, latar pelabuhan diringkas.<br/><b>Prompt metadata →</b> Prompt: “graphite and ink sketch, fisherman sitting mending a fishing net, coils of net and rope, harbour posts behind” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Graphite-style sketch</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-041.webp" data-title="Water Buffalo & Egret — Sketching study"><img src="assets/work-041.webp" alt="Graphite sketch of a water buffalo standing in a flooded rice field with a white egret on its back" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Animal</span><span class="tag">Graphite</span></div>
-        <h3>Water Buffalo & Egret</h3><p>The classic rice-field partnership: a buffalo standing in the flood, an egret riding first class. Drawn as one tonal mass with one white accent.</p>
-        <div class="process-note"><b>Process →</b> Gesture cepat untuk pose → massa gelap kerbau dikunci → kuntul dibiarkan putih kertas sebagai aksen.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Kuntul putih kecil di atas kerbau gelap raksasa adalah lelucon skala yang disengaja — sekaligus bukti kontrol nilai (value).<br/><b>Style choices →</b> Grafit dengan area tonal menyerupai wash, detail rumput air selektif.<br/><b>Prompt metadata →</b> Prompt: “graphite pencil sketch, water buffalo standing in a flooded rice field, white egret on its back, rice shoots” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Graphite-style sketch</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-042.webp" data-title="Rainy Alley Perspective — Sketching study"><img src="assets/work-042.webp" alt="Ink perspective sketch of a narrow rainy alley with wet reflections" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Architecture</span><span class="tag">Ink</span></div>
-        <h3>Rainy Alley Perspective</h3><p>A narrow alley in the rain, drawn in strict two-point perspective — then loosened everywhere the water touches it.</p>
-        <div class="process-note"><b>Process →</b> Garis horizon dan titik hilang dipasang dulu → tinta tegas tanpa hapus → pantulan digambar sebagai arsiran patah-patah.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Pantulan tanah basah digambar sebagai arsiran horizontal yang patah — hujan bisa dirasakan tanpa satu pun garis tetes hujan di langit.<br/><b>Style choices →</b> Studi perspektif tinta dua titik, kontras basah-kering.<br/><b>Prompt metadata →</b> Prompt: “ink sketch, rainy narrow alley in two-point perspective, wet stone reflections drawn with hatching, distant umbrellas” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Ink-style sketch</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="sketching">
-        <button class="thumb" data-full="assets/work-043.webp" data-title="Botanical Sketch — Frangipani — Sketching study"><img src="assets/work-043.webp" alt="Botanical graphite sketch of a frangipani branch with a single blossom detail inset" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Sketching</span><span class="tag">Botanical</span><span class="tag">Graphite</span></div>
-        <h3>Botanical Sketch</h3><p>A frangipani branch drawn like a botanical plate — full branch, plus one blossom studied alone in the corner inset. The Agrotechnology habit: draw the plant correctly, or not at all.</p>
-        <div class="process-note"><b>Process →</b> Spesimen diamati langsung → cabang utama digambar sekali jalan → inset bunga dikerjakan dengan garis paling halus.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Satu cabang utuh plus inset satu bunga — spesimen yang sama pada dua skala, seperti plat botanical sungguhan.<br/><b>Style choices →</b> Plat botanical grafit, garis halus, label kosong ala buku sketsa.<br/><b>Prompt metadata →</b> Prompt: “botanical graphite sketch, frangipani branch with flowers and leaves, small detail inset of a single blossom, cream paper” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Graphite-style sketch</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-044.webp" data-title="Koko's Night Shift — Cartooning"><img src="assets/work-044.webp" alt="Cartoon of Koko the orange cat barista pouring coffee in a cosy night café" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Character</span><span class="tag">Digital</span></div>
-        <h3>Koko's Night Shift</h3><p>Koko the cat barista works the night shift — last coffee of the day, poured with a flourish under the café’s warm lamps.</p>
-        <div class="process-note"><b>Process →</b> Siluet diuji hitam-putih dulu; ekspresi harus terbaca pada ukuran thumbnail sebelum warna ditambahkan.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Lampu gantung yang hangat menjustifikasi palet malam dan membuat bulu oranye Koko bercahaya melawan kafe yang gelap.<br/><b>Style choices →</b> Kartun datar (flat colour) dengan cel shading, latar kafe rinci dan nyaman.<br/><b>Prompt metadata →</b> Prompt: “cartoon, cheerful orange cat barista in an apron pouring coffee at a cosy night café, warm hanging lamps, bold outlines, flat colours” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Vector-style cartooning</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-045.webp" data-title="Owi's Lost Glasses — Cartooning"><img src="assets/work-045.webp" alt="Cartoon of Owi the owl librarian searching for glasses that sit on top of his own head" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Character</span><span class="tag">Digital</span></div>
-        <h3>Owi's Lost Glasses</h3><p>Owi has searched the whole library for his glasses. They have been on his head the entire time. A one-glance gag about every librarian’s worst enemy: himself.</p>
-        <div class="process-note"><b>Process →</b> Lelucon dibangun dari ekspresi dulu; properti (tumpukan buku, tangga) ditambahkan hanya untuk memperkuat pencarian.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Lelucon dipentaskan dalam satu lirikan — kacamata di kepalanya, cakar mencari di meja; tanpa perlu caption.<br/><b>Style choices →</b> Kartun datar, cokelat perpustakaan dengan satu aksen dasi kupu-kupu teal.<br/><b>Prompt metadata →</b> Prompt: “cartoon, round sleepy owl librarian with a bow tie searching everywhere for his lost glasses which sit on top of his own head, library” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Vector-style cartooning</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-046.webp" data-title="Mbah Putri's Smartphone Lesson — Cartooning"><img src="assets/work-046.webp" alt="Cartoon of a grandmother learning to use a smartphone, taught by her laughing grandchild on a porch" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Characters</span><span class="tag">Digital</span></div>
-        <h3>Mbah Putri's Smartphone Lesson</h3><p>Lesson one: how to video-call. Lesson two: why is the flashlight on. Mbah Putri and her grandson, in the most patient tech-support session in the village.</p>
-        <div class="process-note"><b>Process →</b> Dua karakter digambar sebagai pasangan cermin — tawa yang sama, generasi berbeda — sebelum latar teras dikerjakan.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Nenek dan cucu saling mencerminkan tawa masing-masing; ponselnya dibuat kecil supaya hubungannya, bukan gadget-nya, yang menjadi subjek.<br/><b>Style choices →</b> Kartun datar hangat, latar teras rumah dengan jemuran dan tanaman.<br/><b>Prompt metadata →</b> Prompt: “cartoon, sweet grandmother with grey bun and glasses learning to use a smartphone, grandchild teaching her, both laughing on a porch” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Vector-style cartooning</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-047.webp" data-title="Little Lantern & Firefly Friends — Cartooning"><img src="assets/work-047.webp" alt="Cartoon of a smiling living paper lantern character walking at night with glowing fireflies" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Character</span><span class="tag">Digital</span></div>
-        <h3>Little Lantern & Firefly Friends</h3><p>Little Lantern walks the garden path home, lit from inside, while her firefly friends answer with lights of their own — big glow, small glows, all the way home.</p>
-        <div class="process-note"><b>Process →</b> Karakter dirancang dari siluet lentera kertas; cahaya internal digambar sebagai gradasi kuning sederhana agar tetap terbaca kecil.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Cahaya lentera menerangi jalan sementara kunang-kunang menjawab dengan cahaya yang lebih kecil — ritme pijar besar dan kecil.<br/><b>Style choices →</b> Kartun malam, biru pekat dengan pijar kuning hangat.<br/><b>Prompt metadata →</b> Prompt: “cartoon, cute living paper lantern character with a happy face walking at night with glowing firefly friends, garden path” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Vector-style cartooning</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-048.webp" data-title="Noodle Cart Race — Cartooning"><img src="assets/work-048.webp" alt="Cartoon of two noodle cart vendors racing their food carts down a village street, chickens scattering" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Action</span><span class="tag">Digital</span></div>
-        <h3>Noodle Cart Race</h3><p>Two noodle carts. One village street. Zero brakes. The great gerobak grand prix — chickens officiating, steam marking the racing line.</p>
-        <div class="process-note"><b>Process →</b> Garis kecepatan dan ayam yang beterbangan digambar sebelum detail gerobak, supaya energi adegan tidak hilang saat pewarnaan.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Garis kecepatan, syal beterbangan, dan ayam yang berhamburan menjual kecepatan; kedua gerobak tetap sejajar supaya rivalitasnya terbaca dalam satu frame.<br/><b>Style choices →</b> Kartun datar energik dengan garis gerak (motion lines), palet siang cerah.<br/><b>Prompt metadata →</b> Prompt: “cartoon, two rival noodle cart vendors racing wooden food carts down a village street, motion lines, scarves flying, chickens scattering” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Vector-style cartooning</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-049.webp" data-title="Bibo Learns to Dance — Cartooning"><img src="assets/work-049.webp" alt="Cartoon of Bibo the small blue robot dancing with laughing children while a gamelan musician plays" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Character</span><span class="tag">Digital</span></div>
-        <h3>Bibo Learns to Dance</h3><p>Bibo the robot can calculate anything except rhythm — so the village children teach him the old way: copy, wobble, laugh, repeat, to live gamelan.</p>
-        <div class="process-note"><b>Process →</b> Pose anak-anak digambar sebagai “kunci gerakan”, lalu Bibo meniru setiap pose setengah ketukan terlambat.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Bibo meniru pose anak-anak setengah ketukan terlambat — komedinya ada pada gema gerak itu; pemain gamelan menambatkan adegan pada Jawa.<br/><b>Style choices →</b> Kartun datar ceria, not musik sebagai dekorasi, latar halaman desa.<br/><b>Prompt metadata →</b> Prompt: “cartoon, small friendly blue robot learning to dance with laughing village children, gamelan musician in the background, musical notes in the air” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Vector-style cartooning</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-050.webp" data-title="Satay Cat & Mouse Truce — Cartooning"><img src="assets/work-050.webp" alt="Cartoon of the satay cat and a mouse shaking hands and sharing a plate of satay at sunset" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Characters</span><span class="tag">Digital</span></div>
-        <h3>Satay Cat & Mouse Truce</h3><p>After a hundred chases, the satay cat and the mouse call a truce the only honourable way: one plate of satay, shared at sunset, first skewer to the mouse.</p>
-        <div class="process-note"><b>Process →</b> Adegan dibangun dari satu gestur — jabat tangan di tengah frame — lalu matahari terbenam dan meja diatur mengelilinginya.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Satu piring bersama di antara dua mantan musuh; jabat tangannya diletakkan tepat di tengah di bawah matahari terbenam.<br/><b>Style choices →</b> Kartun datar hangat, palet matahari terbenam oranye-keemasan.<br/><b>Prompt metadata →</b> Prompt: “cartoon, satay seller cat and a little mouse shaking hands in a truce, sharing one plate of satay at sunset” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Vector-style cartooning</span><span>Sample work</span></div></div>
-      </article>
-
-      <article class="work" data-cat="cartooning">
-        <button class="thumb" data-full="assets/work-051.webp" data-title="Mango Thief Mystery — Cartooning"><img src="assets/work-051.webp" alt="Cartoon of a detective cat with a magnifying glass following paw prints in a mango orchard" loading="lazy"/></button>
-        <div class="work-body"><div class="tags"><span class="tag hot">Cartooning</span><span class="tag">Character</span><span class="tag">Digital</span></div>
-        <h3>Mango Thief Mystery</h3><p>Someone has been stealing the mangoes. Detective Koko is on the case — and the paw prints, he notes professionally, are exactly his size.</p>
-        <div class="process-note"><b>Process →</b> Jejak kaki digambar sebagai garis pandu diagonal; kaca pembesar memperbesar satu jejak sebagai punchline visual.</div>
-        <div class="doc-note"><b>Creative decisions →</b> Jejak telapak memandu mata menuju kucing detektif; kaca pembesar memperbesar satu jejak sebagai punchline visual.<br/><b>Style choices →</b> Kartun misteri datar, hijau kebun dengan aksen mangga oranye.<br/><b>Prompt metadata →</b> Prompt: “cartoon, detective cat with a magnifying glass and cap following paw prints in a mango orchard, cute mystery mood” · Format persegi · Sample work digital.</div>
-        <div class="meta-row"><span>Vector-style cartooning</span><span>Sample work</span></div></div>
       </article>
     </div>
     <p id="emptyMsg" class="hidden" style="color:var(--muted);font-weight:700">No work in this filter yet.</p>
@@ -699,18 +357,6 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
     </div>
   </section>
 
-  <!-- TOOLS -->
-  <section id="tools" style="padding-top:6px">
-    <div class="sec-head"><h2 class="serif">Tools &amp; process</h2><p>Five tools cover the whole pipeline — from the first gesture sketch to the file a client can print. <strong>Adobe Illustrator</strong> and <strong>Adobe Photoshop</strong> are the core pair: Illustrator for clean character line work built from references, Photoshop for painting, colour, lighting and final polish. Each piece in this portfolio names the workflow it came from in its documentation note.</p></div>
-    <div class="tools">
-      <div class="tool"><div class="tname">Adobe Illustrator<span class="coretag">CORE</span></div><p>Vector character design and clean line work — building artwork from references, redrawing sketches into crisp, scalable characters and mascots.</p></div>
-      <div class="tool"><div class="tname">Adobe Photoshop<span class="coretag">CORE</span></div><p>Digital painting, colour, lighting and final polish — turning sketches and references into finished, print-ready illustration.</p></div>
-      <div class="tool"><div class="tname">Procreate</div><p>Sketching and painting on iPad — gesture studies, thumbnails and first colour passes, anywhere.</p></div>
-      <div class="tool"><div class="tname">Clip Studio Paint</div><p>Inking and comic production — panels, balloons, expression sheets and sequential pages.</p></div>
-      <div class="tool"><div class="tname">Affinity Suite</div><p>Affinity Photo &amp; Designer for layout, book mock-ups, and non-destructive retouching.</p></div>
-    </div>
-  </section>
-
   <!-- SKILLS -->
   <section id="skills" style="padding-top:6px">
     <div class="sec-head"><h2 class="serif">Skills &amp; what I can deliver</h2></div>
@@ -720,7 +366,6 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
         <div class="skill">Sketching <span>Graphite style • Ink • Wash</span></div>
         <div class="skill">Cartooning <span>Characters • Comics • Editorial</span></div>
         <div class="skill">Character design <span>Turnarounds • Expression sheets</span></div>
-        <div class="skill">Adobe Illustrator · Photoshop <span>Core tools — reference-based artwork, variations &amp; final polish</span></div>
         <div class="skill">Visual storytelling <span>Composition • Panel timing</span></div>
         <div class="skill">Observation drawing <span>Portrait • Architecture • Animals</span></div>
       </div>
